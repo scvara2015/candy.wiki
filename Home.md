@@ -1,5 +1,5 @@
 ## 4 CONSEJOS PARA VOLVER A CORRER DESPUÉS DE UNA LESIÓN
-
+![](https://traderguru.site/blog/wp-content/uploads/2019/09/after-injury-start-running-slow-1-696x464.jpg)
 Correr regularmente suele mejorar la salud, pero este deporte también tiene su lado negativo: las lesiones (rodilla del corredor, problemas en las espinillas, etc). Algunos movimientos o malos hábitos nos pueden jugar una mala pasada en más de una ocasión, pero es importante armarse de paciencia y recuperarse bien antes de retomar el running. Aquí tienes cuatro consejos que te pueden ayudar en el proceso:
 
 1. ENCUENTRA EL MOMENTO ADECUADO
